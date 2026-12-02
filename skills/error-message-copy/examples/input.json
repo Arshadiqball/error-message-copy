@@ -1,0 +1,4 @@
+{
+  "next_step": "check the card number",
+  "message": "The card was declined. Check the card number and try again."
+}
